@@ -1,0 +1,27 @@
+{
+  "name": "telegram-survey-bot",
+  "version": "1.0.0",
+  "description": "بوت تيليجرام لحل الاستبيانات تلقائياً بالذكاء الاصطناعي",
+  "type": "module",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer": "^22.15.0",
+    "axios": "^1.7.7",
+    "https-proxy-agent": "^7.0.5",
+    "socks-proxy-agent": "^8.0.4",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.70.0",
+    "dotenv": "^16.4.7",
+    "fs-extra": "^11.2.0",
+    "uuid": "^10.0.0"
+  }
+}
